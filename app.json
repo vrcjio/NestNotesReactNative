@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "TestJS",
-    "slug": "TestJS",
+    "name": "NoteNest",
+    "slug": "NoteNest",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -17,13 +17,19 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
+        "foregroundImage": "./assets/icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.ishchoudhary.NoteNest"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "b1b4bd81-3ee3-4ea3-a7db-563335147e96"
+      }
     }
   }
 }
